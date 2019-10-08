@@ -8,7 +8,7 @@ The user will need to install Anaconda (Python3), the Climate Predictability Too
 
 For Windows, we presently recommend to install a Virtual Machine with all needed packages. Instructions and necessary resources can be found [here](https://drive.google.com/drive/u/2/folders/1qBpgzple1DBt9l0Up_9mc1VqLhkhFGSc). Read the PyCPTUbuntuREADME.txt file located in that folder for details. 
 
-## Executing PyCPT
+## PyCPT structure
 PyCPT is broadly divided in four steps.
 ![](https://github.com/agmunozs/PyCPT/blob/master/figures/PyCPT_structure.png)
 
@@ -19,3 +19,6 @@ The download and CPT execution section deals with preparing all the needed input
 The skill assessment section visualizes predictive skill metrics as maps or text.
 
 And the forecast section deals with the ensemble generation and production of forecast maps and other figures, with a especial focus on flexible formats (the use of the entire forecast probability density function).
+
+## Executing PyCPT
+Several examples are provided via the Jupyter notebooks available in the [Code](https://github.com/agmunozs/PyCPT) section.
