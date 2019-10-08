@@ -1,1 +1,1 @@
-![](https://iri.columbia.edu/wp-content/themes/iri/assets/images/logo-iri-large.png)
+![](https://i0.wp.com/newyork.thecityatlas.org/files/IRI20Logo.jpg?fit=1520%2C552)
