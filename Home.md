@@ -10,6 +10,6 @@ For Windows, we presently recommend to install a Virtual Machine with all needed
 
 ## Executing PyCPT
 PyCPT is broadly divided in four steps.
-
+![](https://github.com/agmunozs/PyCPT/blob/master/figures/PyCPT_structure.png)
 
 
