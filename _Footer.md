@@ -1,0 +1,1 @@
+![](https://iri.columbia.edu/wp-content/themes/iri/assets/images/logo-iri-large.png)
