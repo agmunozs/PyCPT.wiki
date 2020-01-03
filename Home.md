@@ -8,7 +8,7 @@ The user will need to install Anaconda (Python3), the Climate Predictability Too
 
 **For Windows users**, we presently recommend to install a Virtual Machine with all needed packages. Instructions and necessary resources can be found [here](https://drive.google.com/drive/u/2/folders/1qBpgzple1DBt9l0Up_9mc1VqLhkhFGSc). Read the PyCPTUbuntuREADME.txt file located in that link for details. 
 
-**[ONLY needed for the s2s version]** Create the file .IRIDLAUTH in the main PyCPT folder. It must contain only one line with the Data Library S2S key (104 characters) obtained via [this link]( https://iridl.ldeo.columbia.edu/auth/genkey) **Please keep do not share your key**
+**[ONLY needed for the s2s version]** Create the file .IRIDLAUTH in the main PyCPT folder. It must contain only one line with the Data Library S2S key (104 characters) obtained via [this link]( https://iridl.ldeo.columbia.edu/auth/genkey) _**Please keep do not share your key**_
 
 ## PyCPT structure
 PyCPT is broadly divided in four steps.
